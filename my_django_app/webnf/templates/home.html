@@ -1,0 +1,80 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home - Profil Mumtaaz{% endblock %}
+
+{% block content %}
+<div class="row align-items-center">
+    <div class="col-lg-5 text-center mb-4 mb-lg-0">
+        <img src="{% static 'images/mutaz.png' %}" alt="Mumtaaz Abdurrahman" class="img-fluid rounded-circle shadow-lg"
+            style="max-width: 300px; border: 5px solid #003dd6;">
+    </div>
+    <div class="col-lg-7">
+        <h1 class="display-4 fw-bold mb-3" style="color: #2c3e50;">
+            Hi, Saya <span style="color: #003dd6;">Mumtaaz Abdurrahman</span>
+        </h1>
+        <h4 class="text-muted mb-4">Mahasiswa & Designer Grafis </h4>
+
+        <p style="text-align: justify; line-height: 1.8;">
+            Sebagai seorang pelajar yang memiliki passion tinggi di bidang teknologi, saya telah mengembangkan keahlian
+            dalam Frontend Development, Machine Learning, dan Design Grafis. Pengalaman PKL dan freelance telah
+            memberikan saya pemahaman mendalam tentang kebutuhan industri dan cara mengimplementasikan solusi teknologi
+            yang efektif.
+        </p>
+
+        <p style="text-align: justify; line-height: 1.8;">
+            Saya percaya bahwa teknologi dapat mengubah cara kita bekerja dan berinteraksi. Dengan kombinasi kreativitas
+            dalam design dan logika dalam programming, saya siap membantu mewujudkan visi digital Anda.
+        </p>
+
+        <div class="mt-4">
+            <h5 class="mb-3"><i class="bi bi-code-square text-primary"></i> Keahlian Teknis:</h5>
+            <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-primary p-2">HTML & CSS</span>
+                <span class="badge bg-primary p-2">JavaScript</span>
+                <span class="badge bg-primary p-2">Python</span>
+                <span class="badge bg-primary p-2">Django</span>
+                <span class="badge bg-primary p-2">Bootstrap & Tailwind CSS</span>
+                <span class="badge bg-primary p-2">Git & GitHub</span>
+                <span class="badge bg-primary p-2">MySQL</span>
+                <span class="badge bg-primary p-2">Figma</span>
+                <span class="badge bg-primary p-2">Adobe Photoshop</span>
+                <span class="badge bg-primary p-2">Adobe Illustrator</span>
+                <span class="badge bg-primary p-2">Canva</span>
+                <span class="badge bg-primary p-2">Capcut</span>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <a href="{% url 'about' %}" class="btn btn-primary btn-lg me-2">
+                <i class="bi bi-person-lines-fill"></i> Lihat Profil Lengkap
+            </a>
+            <a href="{% url 'gallery' %}" class="btn btn-outline-primary btn-lg">
+                <i class="bi bi-images"></i> Lihat Gallery
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Quick Stats -->
+<div class="row mt-5 pt-5 border-top">
+    <div class="col-md-4 col-6 text-center mb-4">
+        <div class="p-4 bg-light rounded">
+            <h2 class="text-primary fw-bold">1</h2>
+            <p class="mb-0 text-muted">Tahun Pengalaman</p>
+        </div>
+    </div>
+    <div class="col-md-4 col-6 text-center mb-4">
+        <div class="p-4 bg-light rounded">
+            <h2 class="text-primary fw-bold">10+</h2>
+            <p class="mb-0 text-muted">Project Selesai</p>
+        </div>
+    </div>
+    <div class="col-md-4 col-6 text-center mb-4">
+        <div class="p-4 bg-light rounded">
+            <h2 class="text-primary fw-bold">5+</h2>
+            <p class="mb-0 text-muted">Happy Clients</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

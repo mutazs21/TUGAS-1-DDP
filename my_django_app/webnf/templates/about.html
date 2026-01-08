@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+
+{% block title %}About Me - Profil Mumtaaz{% endblock %}
+
+{% block content %}
+<h1 class="display-5 fw-bold text-center mb-4" style="color: #2c3e50;">
+    About Me
+</h1>
+<p class="text-center text-muted mb-5">Kenali lebih dekat tentang saya</p>
+
+<!-- Biodata Singkat -->
+<div class="card mb-5 border-0 shadow-sm">
+    <div class="card-body p-4">
+        <h3 class="card-title mb-4"><i class="bi bi-info-circle text-primary"></i> Biodata Diri</h3>
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <p><strong>Nama Lengkap:</strong> Mumtaaz Abdurrahman</p>
+                <p><strong>Tempat, Tanggal Lahir:</strong> Depok, 21 April 2007</p>
+                <p><strong>Jenis Kelamin:</strong> Laki-laki</p>
+            </div>
+            <div class="col-md-6 mb-3">
+                <p><strong>Alamat:</strong> Depok, Jawa Barat</p>
+                <p><strong>Email:</strong> mumtaaz210@example.com</p>
+                <p><strong>Telepon:</strong> +62 812-3456-7890</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Riwayat Pendidikan -->
+<div class="card mb-5 border-0 shadow-sm">
+    <div class="card-body p-4">
+        <h3 class="card-title mb-4"><i class="bi bi-mortarboard text-primary"></i> Riwayat Pendidikan</h3>
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead class="table-primary">
+                    <tr>
+                        <th>Tahun</th>
+                        <th>Jenjang</th>
+                        <th>Nama Institusi</th>
+                        <th>Jurusan/Program</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025 - Sekarang</td>
+                        <td>S1 (Sarjana)</td>
+                        <td>STT Nurul Fikri</td>
+                        <td>Teknik Informatika</td>
+                    </tr>
+                    <tr>
+                        <td>2022 - 2025</td>
+                        <td>SMK</td>
+                        <td>SMK Ekonomika</td>
+                        <td>DKV</td>
+                    </tr>
+                    <tr>
+                        <td>2019 - 2022</td>
+                        <td>SMP</td>
+                        <td>SMPIT AL-Himakh</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>20013 - 2019</td>
+                        <td>SD</td>
+                        <td>SDIT AL-Hikmah</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+{% endblock %}

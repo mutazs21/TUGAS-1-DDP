@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block title %}Gallery - Profil Mumtaaz{% endblock %}
+
+{% block content %}
+<h1 class="display-5 fw-bold text-center mb-4" style="color: #2c3e50;">
+    Gallery
+</h1>
+<p class="text-center text-muted mb-5">Dokumentasi kegiatan dan project saya</p>
+
+<!-- Gallery Grid -->
+<div class="row g-4">
+    {% for item in gallery_items %}
+    <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100 gallery-item">
+            <img src="{{ item.image }}" class="card-img-top"
+                alt="{{ item.title }}" style="height: 250px; object-fit: cover;">
+            <div class="card-body">
+                <h5 class="card-title fw-bold">{{ item.title }}</h5>
+                <p class="card-text text-muted">
+                    {{ item.description }}
+                </p>
+                <small class="text-muted">
+                    <i class="bi bi-calendar3"></i> {{ item.date }}
+                </small>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<style>
+    .gallery-item {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+    }
+
+    .gallery-item:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2) !important;
+    }
+</style>
+{% endblock %}
